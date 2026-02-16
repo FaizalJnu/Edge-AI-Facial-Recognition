@@ -1,0 +1,16 @@
+face-recognition-pipeline/
+├── Makefile 
+├── src/
+│   ├── main.cpp 
+│   ├── pipeline_builder.cpp 
+│   ├── face_recognizer.cpp
+│   └── probe_handler.cpp
+├── include/
+│   ├── pipeline_builder.h 
+│   ├── face_recognizer.h 
+│   └── probe_handler.h 
+└── configs/
+    ├── pgie_detector_config.txt
+    ├── tracker_config.txt 
+    ├── sgie_recognizer_config.txt
+    └── face_database.txt

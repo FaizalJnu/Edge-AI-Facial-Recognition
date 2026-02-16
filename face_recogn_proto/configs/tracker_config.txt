@@ -1,0 +1,28 @@
+[tracker]
+# Tracker library to use
+# Options: NvDCF, NvDeepSORT, NvSORT
+tracker-type=NvDCF
+
+# For NvDCF tracker
+[NvDCF]
+enable=1
+# Feature dimension for tracker
+feature-dim=128
+# Past frame buffer for smoothing
+past-frame=4
+# Future frame buffer
+future-frame=2
+# Termination age (frames before removing lost track)
+termination-age=30
+# Early termination age
+early-termination-age=5
+# IOU threshold for track matching
+iou-threshold=0.3
+# Minimum detection score to start tracking
+min-detection-confidence=0.5
+# Maximum shadow age
+shadow-age=30
+
+# Display options
+display-tracking-id=1
+display-confidence=1
